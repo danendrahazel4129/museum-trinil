@@ -1,0 +1,26 @@
+[
+    {
+        "nama": "alim",
+        "email": "danen@mail.com",
+        "kategori": "Pelajar\/Mahasiswa",
+        "tanggal_lahir": "2007-05-12",
+        "password": "$2y$10$.B3e.N3UsAVwC9dU1BeG0O448TpOL2Jgfpu9Ai81xtK5s0liEQ5AG",
+        "tanggal_daftar": "2026-11-06"
+    },
+    {
+        "nama": "danendra hazel",
+        "email": "elfreda@mail.com",
+        "kategori": "Pelajar\/Mahasiswa",
+        "tanggal_lahir": "2007-05-12",
+        "password": "$2y$10$kCSgicCysanxDlm3zdqwGOGOTd..EGhqsenHedmbZNqGXycC5RCZi",
+        "tanggal_daftar": "2026-11-20"
+    },
+    {
+        "nama": "alim",
+        "email": "alim@mail.com",
+        "kategori": "Pelajar\/Mahasiswa",
+        "tanggal_lahir": "2006-11-11",
+        "password": "$2y$10$7PxCp4ZxqThTKCdOdOqtEerMcRssXwjaIMfTOSDMfQ8DZA547dQu.",
+        "tanggal_daftar": "2026-11-20"
+    }
+]
